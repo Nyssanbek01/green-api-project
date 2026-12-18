@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green-Api</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="left-panel">
+            <input type="text" id="idInstance" placeholder="idInstance">
+            <input type="password" id="apiTokenInstance" placeholder="ApiTokenInstance">
+            <button id="getSettings">getSettings</button>
+            <button id="getStateInstance">getStateInstance</button>
+            <input type="tel" id="phoneNumber" placeholder="Номер телефона">
+            <input type="text" id="message" placeholder="Сообщение">
+            <button id="sendMessage">sendMessage</button>
+            <input type="tel" id="filePhoneNumber" placeholder="Номер получателя">
+            <input type="url" id="fileUrl" placeholder="URL файлa">
+            <input type="text" id="fileName" placeholder="Имя файла">
+            <button id="sendFileByUrl">sendFileByUrl</button>
+        </div>
+
+        <div class="right-panel">
+            <h4>Ответ:</h4>
+            <textarea name="JSON" id="response" readonly placeholder="Ответ API"></textarea>
+        </div>
+
+
+    </div>
+    <Script src="script.js"></Script>
+</body>
+
+
+</html>
